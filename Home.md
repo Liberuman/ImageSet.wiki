@@ -33,9 +33,9 @@
 
 相册页面展示如下：
 
-<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/default_grid_image.jpg" width = "300" height = "533" />
-<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/default_list_image.jpg" width = "300" height = "533" />
-<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/default_preview_image.jpg" width = "300" height = "533" />
+<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/default_grid_image.jpg" width = "250" height = "444" />
+<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/default_list_image.jpg" width = "250" height = "444" />
+<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/default_preview_image.jpg" width = "250" height = "444" />
 
 同时提供了丰富的接口，以便开发者自定义需要的样式，为了验证这些接口的扩展性，实现了一个仿微信的图片选择组件，界面显示如下：
 
