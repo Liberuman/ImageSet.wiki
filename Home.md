@@ -39,9 +39,7 @@
 
 同时提供了丰富的接口，以便开发者自定义需要的样式，为了验证这些接口的扩展性，实现了一个仿微信的图片选择组件，界面显示如下：
 
-<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/wx_grid_image.jpg" width = "300" height = "533" />
-<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/wx_list_image.jpg" width = "300" height = "533" />
-<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/wx_preview_image.jpg" width = "300" height = "533" />
+<img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/wx_grid_image.jpg" width = "300" height = "533" /><img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/wx_list_image.jpg" width = "300" height = "533" /><img src="https://github.com/JuHonggang/ImageSet/blob/master/app/src/main/assets/wx_preview_image.jpg" width = "300" height = "533" />
 
 ***说明：*** 对于页面样式，每个APP都有特定的风格，所以对图片选择器中的每个页面提供了自定义布局样式的接口，上面的仿微信图片选择器就是使用这些接口实现的，与前面的图片选择器共用了一套逻辑。
 
